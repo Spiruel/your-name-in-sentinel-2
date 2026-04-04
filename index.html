@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="description" content="Type your name and see it spelled out in Sentinel-2 satellite imagery. Explore Earth from space, letter by letter, with ESA Copernicus Sentinel-2 images." />
+    <title>Your Name in Sentinel-2</title>
+    <script defer src="https://spiruel.github.io/analytics.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" type="image/x-icon" href="./favicon/favicon-1.ico?v=13" id="favicon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simple-keyboard@latest/build/css/index.css" />
+    <link rel="stylesheet" href="./assets/style.css?v=13" />
+  </head>
+  <body>
+    <div class="headerElement" id="header">
+      <div class="title">
+        <b>Your Name In Sentinel-2</b>
+      </div>
+      <i class="material-icons w3-xlarge" id="helpIcon" role="button" tabindex="0" aria-label="Open info">help_outline</i>
+    </div>
+
+    <div id="qr-popup" class="qr-popup" role="dialog" aria-modal="true" aria-label="Share your image">
+      <div class="qr-popup-inner" id="QRContainerPopup">
+        <img class="composite" id="final-img" alt="Image Composite" />
+        <button id="qr-close-btn" class="qr-close-btn" aria-label="Close QR code popup">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <h2>Share your image!</h2>
+        <img id="qr-img" alt="QR Code" />
+        <p class="qr-description">
+          Scan this QR code with your mobile device to open the image externally.
+        </p>
+        <button id="copy-link-btn" class="copy-link-btn">
+          <i id="copy-link-icon" class="fas fa-link"></i>
+          <span id="copy-link-text">Copy Link</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="helpContainer" class="qr-popup" role="dialog" aria-modal="true" aria-label="Info">
+      <div class="qr-popup-inner" id="helpContainerPopup">
+        <button id="help-close-btn" class="qr-close-btn" aria-label="Close help popup">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <h2>Info</h2>
+        <p class="qr-description-two" id="info1">
+          The satellite images used in this interactive come from the European Space Agency's Copernicus Sentinel-2 mission, which has captured Earth at 10 metre resolution since 2015.
+        </p>
+        <p class="qr-description-two" id="info3">
+          Sentinel-2 is operated by the <a target="_blank" rel="noopener" href="https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-2">European Space Agency (ESA)</a> under the EU <a target="_blank" rel="noopener" href="https://www.copernicus.eu/">Copernicus</a> programme. Imagery is sourced from <a target="_blank" rel="noopener" href="https://planetarycomputer.microsoft.com/">Microsoft Planetary Computer</a> and links to <a target="_blank" rel="noopener" href="https://browser.dataspace.copernicus.eu/">Copernicus Browser</a>.
+        </p>
+        <p class="qr-description-two" id="info2">
+          Inspired by NASA and USGS's <a target="_blank" rel="noopener" href="https://science.nasa.gov/specials/your-name-in-landsat/">Your Name in Landsat</a>.
+        </p>
+      </div>
+    </div>
+
+    <div id="nameBoxes"></div>
+
+    <div class="floating-wrapper" id="floating-wrapper">
+      <div class="textBelowTitle active" id="textBelowTitle">
+        Type in your name to see it spelled out in Sentinel-2 imagery of Earth!
+      </div>
+      <div class="container">
+        <input type="text" id="nameInput" placeholder="Enter a name" maxlength="50" aria-label="Enter a name" />
+        <button id="enterButton"><b>Enter</b></button>
+        <a class="searchBar-button" id="downloadBtn" role="button" tabindex="0" aria-label="Download PNG" title="Download PNG">
+          <i class="fas fa-download"></i>
+        </a>
+        <a class="searchBar-button" id="qrCodeBtn" role="button" tabindex="0" aria-label="Share with QR code" title="Share">
+          <i class="fas fa-qrcode"></i>
+        </a>
+      </div>
+      <div class="location-info" id="locationInfo">
+        <a href="" target="_blank" rel="noopener" class="location-title" id="locationTitle"></a>
+        <br />
+        <a href="" target="_blank" rel="noopener" class="location-coordinates" id="locationCoordinates"></a>
+      </div>
+    </div>
+
+    <div class="inspiration-credit" id="inspirationCredit">
+      Inspired by NASA and USGS's <a target="_blank" rel="noopener" href="https://science.nasa.gov/specials/your-name-in-landsat/">Your Name in Landsat</a>.
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/simple-keyboard@latest/build/index.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+    <script src="./letters_config.js?v=13"></script>
+    <script src="./assets/main.js?v=13"></script>
+  </body>
+</html>
