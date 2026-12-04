@@ -10,7 +10,7 @@ const LETTERS_CONFIG = {
     {"id": "2_0", "title": "Great Fish River Nature Reserve, South Africa", "coords": "33°03'36.0\" S, 26°49'40.8\" E", "lat": -33.06, "lng": 26.828, "zoom": 13, "date": "2024-06-09", "layer": "4-FALSE-COLOR-URBAN", "maps": "https://maps.google.com/?q=-33.06,26.828&ll=-33.06,26.828&z=13"},
   ],
   "3": [
-    {"id": "3_0", "title": "Northern Lights County, Alberta, Canada", "coords": "57°53'22.2\" N, 118°04'30.4\" W", "lat": 57.8895, "lng": -118.0751, "zoom": 14, "date": "2024-08-12", "layer": "4-FALSE-COLOR-URBAN", "maps": "https://maps.google.com/?q=57.8895,-118.0751&ll=57.8895,-118.0751&z=14"},
+    {"id": "3_0", "title": "Northern Lights County, Alberta, Canada", "coords": "57°53'35.2\" N, 118°04'40.8\" W", "lat": 57.8931, "lng": -118.078, "zoom": 14, "date": "2024-08-12", "layer": "1_TRUE_COLOR", "maps": "https://maps.google.com/?q=57.8931,-118.078&ll=57.8931,-118.078&z=14"},
   ],
   "4": [
     {"id": "4_0", "title": "Colorado Springs Airport, Colorado, USA", "coords": "38°48'09.0\" N, 104°41'27.6\" W", "lat": 38.8025, "lng": -104.691, "zoom": 14, "date": "2024-10-04", "layer": "1_TRUE_COLOR", "maps": "https://maps.google.com/?q=38.8025,-104.691&ll=38.8025,-104.691&z=14"},
@@ -22,13 +22,13 @@ const LETTERS_CONFIG = {
     {"id": "6_0", "title": "Amazon River, Peru", "coords": "4°11'25.8\" S, 73°19'36.8\" W", "lat": -4.1905, "lng": -73.3269, "zoom": 12, "date": "2024-09-01", "layer": "1_TRUE_COLOR", "maps": "https://maps.google.com/?q=-4.1905,-73.3269&ll=-4.1905,-73.3269&z=12"},
   ],
   "7": [
-    {"id": "7_0", "title": "Evenkiysky District, Krasnoyarsk, Russia", "coords": "59°54'12.6\" N, 102°42'00.0\" E", "lat": 59.9035, "lng": 102.7, "zoom": 13, "date": "2022-09-18", "layer": "4-FALSE-COLOR-URBAN", "maps": "https://maps.google.com/?q=59.9035,102.7&ll=59.9035,102.7&z=13"},
+    {"id": "7_0", "title": "Evenkiysky District, Krasnoyarsk, Russia", "coords": "59°54'36.7\" N, 102°41'56.4\" E", "lat": 59.9102, "lng": 102.699, "zoom": 13, "date": "2022-09-18", "layer": "4-FALSE-COLOR-URBAN", "maps": "https://maps.google.com/?q=59.9102,102.699&ll=59.9102,102.699&z=13"},
   ],
   "8": [
     {"id": "8_0", "title": "Hudson Bay, Ontario, Canada", "coords": "55°51'28.8\" N, 87°52'55.2\" W", "lat": 55.858, "lng": -87.882, "zoom": 12, "date": "2023-08-04", "layer": "4-FALSE-COLOR-URBAN", "maps": "https://maps.google.com/?q=55.858,-87.882&ll=55.858,-87.882&z=12"},
   ],
   "9": [
-    {"id": "9_0", "title": "Leipzig, Saxony, Germany", "coords": "51°18'19.8\" N, 12°32'56.4\" E", "lat": 51.3055, "lng": 12.549, "zoom": 14, "date": "2025-08-12", "layer": "1_TRUE_COLOR", "maps": "https://maps.google.com/?q=51.3055,12.549&ll=51.3055,12.549&z=14"},
+    {"id": "9_0", "title": "Leipzig, Saxony, Germany", "coords": "51°18'21.6\" N, 12°32'58.2\" E", "lat": 51.306, "lng": 12.5495, "zoom": 14, "date": "2025-08-12", "layer": "1_TRUE_COLOR", "maps": "https://maps.google.com/?q=51.306,12.5495&ll=51.306,12.5495&z=14"},
   ],
   "a": [
     {"id": "a_0", "title": "Lake Guakhmaz, Azerbaijan", "coords": "40°39'32.4\" N, 47°06'36.0\" E", "lat": 40.659, "lng": 47.11, "zoom": 14, "date": "2025-08-30", "layer": "4-FALSE-COLOR-URBAN", "maps": "https://maps.google.com/?q=40.659,47.11&ll=40.659,47.11&z=14"},

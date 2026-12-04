@@ -258,7 +258,7 @@ function createImages(input, customLetterArray) {
 
       const img = document.createElement('img');
       img.setAttribute('draggable', 'false');
-      img.src = `./images/${cfg.id}.jpg?v=13`;
+      img.src = `./images/${cfg.id}.jpg?v=14`;
       img.alt = cfg.id;
       if (kioskMode) img.classList.add('kiosk');
 
@@ -552,7 +552,7 @@ helpCloseButton.addEventListener('click', () => helpContainer.classList.remove('
 
 const faviconFrames = Array.from(
   { length: 9 },
-  (_, i) => `./favicon/favicon-${i + 1}.ico?v=13`
+  (_, i) => `./favicon/favicon-${i + 1}.ico?v=14`
 );
 
 function startFaviconAnimation() {

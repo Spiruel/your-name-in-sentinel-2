@@ -117,13 +117,13 @@ CANDIDATES: list[Candidate] = [
     Candidate("0_0", "0", "Lake Waccamaw, North Carolina", "USA", 34.2880, -78.5123, 0.090, 0.0, ("06-01", "09-30"), "cir"),
     Candidate("1_0", "1", "Conesus Lake, New York", "USA", 42.7864, -77.7161, 0.105, 0.0, ("06-01", "09-30"), "visual"),
     Candidate("2_0", "2", "Great Fish River Nature Reserve", "South Africa", -33.0600, 26.8280, 0.058, 112.0, ("05-01", "09-30"), "swir"),
-    Candidate("3_0", "3", "Northern Lights County, Alberta", "Canada", 57.8895, -118.0751, 0.017, -18.0, ("06-01", "09-30"), "swir"),
+    Candidate("3_0", "3", "Northern Lights County, Alberta", "Canada", 57.8931, -118.0780, 0.0116, -14.0, ("06-01", "09-30"), "visual"),
     Candidate("4_0", "4", "Colorado Springs Airport, Colorado", "USA", 38.8025, -104.6910, 0.020, 0.0, ("05-01", "10-31"), "visual"),
     Candidate("5_0", "5", "Yukon", "Canada", 66.3405, -134.3505, 0.062, 0.0, ("07-01", "09-10"), "swir"),
     Candidate("6_0", "6", "Amazon River", "Peru", -4.1905, -73.3269, 0.085, 0.0, ("07-01", "09-30"), "visual"),
-    Candidate("7_0", "7", "Evenkiysky District, Krasnoyarsk", "Russia", 59.9035, 102.7000, 0.020, -128.0, ("06-15", "09-30"), "swir"),
+    Candidate("7_0", "7", "Evenkiysky District, Krasnoyarsk", "Russia", 59.9102, 102.6990, 0.0220, -140.0, ("06-15", "09-30"), "swir"),
     Candidate("8_0", "8", "Hudson Bay, Ontario", "Canada", 55.8580, -87.8820, 0.062, 10.0, ("07-15", "09-15"), "swir"),
-    Candidate("9_0", "9", "Leipzig, Saxony", "Germany", 51.3055, 12.5490, 0.015, -12.0, ("05-01", "10-15"), "visual"),
+    Candidate("9_0", "9", "Leipzig, Saxony", "Germany", 51.3060, 12.5495, 0.015, 18.0, ("05-01", "10-15"), "visual"),
 ]
 
 
